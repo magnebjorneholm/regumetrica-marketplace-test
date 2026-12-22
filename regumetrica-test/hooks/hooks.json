@@ -1,0 +1,28 @@
+{
+  "description": "Regumetrica används bara när användaren har skrivit ordet Regumetrica eller valt ett av pluginets kommandon i samtalet.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/gate.py\" prompt",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Skill|mcp__.*[Rr]egumetrica.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/gate.py\" tool",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

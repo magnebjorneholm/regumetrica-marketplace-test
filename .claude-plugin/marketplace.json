@@ -1,0 +1,16 @@
+{
+  "name": "regumetrica-marketplace-test",
+  "owner": {
+    "name": "Magne Björneholm"
+  },
+  "metadata": {
+    "description": "Marknadsplatsen för pluginet Regumetrica: Ei:s intäktsramar för lokalnätsföretagen, räknade med egna antaganden."
+  },
+  "plugins": [
+    {
+      "name": "regumetrica-test",
+      "source": "./regumetrica-test",
+      "description": "Ei:s intäktsramar för lokalnätsföretagen 2024–2027, räknade med egna antaganden och jämförda med nuvarande reglering, och hämtning av handlingar ur Ei:s e-diarium till en egen mapp."
+    }
+  ]
+}
