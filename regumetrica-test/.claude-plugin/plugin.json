@@ -1,7 +1,7 @@
 {
   "name": "regumetrica-test",
   "displayName": "Regumetrica (test)",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Regumetrica räknar Energimarknadsinspektionens (Ei) intäktsramar för lokalnätsföretagen 2024–2027 med dina egna antaganden, jämför med nuvarande reglering och gör Ei:s beslut och föreskrifter sökbara. Det hämtar också handlingar ur Ei:s e-diarium till din mapp. För analytiker på elnätsföretag, myndigheter och konsultbyråer. Skriv Regumetrica i din fråga för att använda det. Kräver ett konto på mcp.regumetrica.com.",
   "author": {
     "name": "Magne Björneholm",

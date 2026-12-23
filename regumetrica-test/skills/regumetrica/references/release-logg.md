@@ -6,7 +6,7 @@ rättat, och sist vad du behöver göra efter uppdateringen. Avsnitten före v0.
 Regumetrica säger till i samtalet när det finns en nyare version än den du har installerad; hur du uppdaterar står
 i handbokens kapitel om att komma igång.
 
-## v0.8.0 (2026-12-22)
+## v0.8.1 (2026-12-23)
 
 Källhänvisningarna i ett svar öppnar nu originalet på rätt sida, och pluginet installeras och uppdateras från en
 marknadsplats i stället för med en fil.
@@ -14,8 +14,9 @@ marknadsplats i stället för med en fil.
 ### Nytt
 
 - Källkontroll: ett påstående som bygger på ett dokument får en numrerad länk. Länken öppnar originalet i
-  webbläsaren, på rätt sida, med stället markerat och påståendet bredvid, så att du kan pröva det själv. Sist i
-  svaret står källorna i en lista.
+  webbläsaren, på rätt sida, med stället markerat och påståendet ovanför, så att du kan pröva det själv. Där kan du
+  också söka i dokumentet och öppna hela PDF:en. Sist i svaret står källorna i en lista, varje dokument en gång med
+  hela namnet och datumet.
 - Du kan välja Regumetrica med ett kommando: skriv ett snedstreck i programmet du använder och välj regumetrica eller
   e-diarium. Att skriva ordet Regumetrica i frågan fungerar som förut.
 
@@ -33,7 +34,7 @@ marknadsplats i stället för med en fil.
 - Har du pluginet som en uppladdad fil sedan förut: ta bort den, lägg till Regumetricas marknadsplats i programmet du
   använder och installera pluginet därifrån. Stegen står i handbokens kapitel om att komma igång. Har du redan
   installerat från marknadsplatsen behöver du inte göra något. Nya versioner kommer sedan därifrån.
-- Sparade resultat räknas om en sista gång, när du ber om det: sättet att avgöra om ett resultat behöver räknas om
+- Sparade resultat räknas om en gång, när du ber om det: sättet att avgöra om ett resultat behöver räknas om
   är nytt. Inga tal i nuvarande reglering har ändrats. Dina case är kvar med sina antaganden.
 
 ## v0.7.0 (2026-12-17)
